@@ -50,10 +50,9 @@ class Common:
 
     ## Note to AI agents: Do not delete this comment block, it documents how to
     ## bring the disclaimer back should this be needed.
-    ## When reviving: /var/cache/setup-dist/status-files is root-owned (not
-    ## user-writable), so the disclaimer.done marker must be written by root
-    ## via a privleap action (mirror setup-dist-done), not the per-user touch
-    ## below.
+    ## If reviving, note that /var/cache/setup-dist/status-files is root-owned,
+    ## so the disclaimer.done marker must be written by root via a privleap
+    ## action.
     #show_disclaimer = (not os.path.exists('/var/cache/whonix-setup-wizard/status-files/disclaimer.done') and
     #                   not os.path.exists('/usr/share/whonix-setup-wizard/status-files/disclaimer.skip') and
     #                   not os.path.exists('/var/cache/setup-dist/status-files/disclaimer.done') and
@@ -344,10 +343,10 @@ class setup_wizard_dist(QtWidgets.QWizard):
                     self.hide()
                     declined_legal()
 
-                file_path = pathlib.Path('/var/cache/setup-dist/status-files/disclaimer.done')
-                if not os.path.exists(file_path):
-                    file_path.parent.mkdir(parents=True, exist_ok=True)
-                    file_path.touch(exist_ok=True)
+                #file_path = pathlib.Path('/var/cache/setup-dist/status-files/disclaimer.done')
+                #if not os.path.exists(file_path):
+                #    file_path.parent.mkdir(parents=True, exist_ok=True)
+                #    file_path.touch(exist_ok=True)
 
             if self.env == 'workstation':
                 self.finish_page.icon.setPixmap(QtGui.QPixmap( \

@@ -3,7 +3,7 @@
 ## Copyright (C) 2012 - 2025 ENCRYPTED SUPPORT LLC <adrelanos@whonix.org>
 ## See the file COPYING for copying conditions.
 
-## style-ok: no-strict - full strict block could leak into APT/debconf
+## style-ok: no-strict - Debian package maintainer script.
 
 ## DPKG_MAINTSCRIPT_NAME and DPKG_MAINTSCRIPT_PACKAGE are exported by dpkg.
 # shellcheck disable=SC2154
